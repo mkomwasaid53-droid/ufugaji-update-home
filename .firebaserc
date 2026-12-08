@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "ufugaji-update"
+  },
+  "targets": {
+    "ufugaji-update": {
+      "hosting": {
+        "ufugaji-update-home": [
+          "ufugaji-update-home"
+        ]
+      }
+    }
+  }
+}
