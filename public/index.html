@@ -1,168 +1,1311 @@
+
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ufugaji Update | Empowering Livestock Farmers Through Technology</title>
-  <meta name="description" content="Ufugaji Update is a digital livestock management and agricultural technology platform dedicated to transforming the livestock sector." />
-  <script src="https://tailwindcss.com"></script>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              50: '#eefaf2',
-              100: '#d6f2df',
-              500: '#15803d',
-              600: '#0f6b2f',
-              700: '#0b5324',
-              800: '#083f1b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ufugaji Update | Digital Livestock & AgriTech Platform</title>
+
+<meta name="description" content="Ufugaji Update is an integrated digital livestock and AgriTech platform connecting farmers, veterinary professionals, livestock experts and agricultural markets through technology and innovation.">
+
+<meta name="keywords" content="Ufugaji Update, Livestock, Agritech, Tanzania, Digital Farming, Livestock Management">
+
+<meta name="author" content="Ufugaji Update">
+
+<meta name="theme-color" content="#116A2E">
+
+<meta property="og:title" content="Ufugaji Update | Empowering Livestock Farmers">
+<meta property="og:description" content="Transforming livestock farming through technology, innovation and knowledge.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #116A2E;
+  --primary-dark: #0B4D20;
+  --primary-light: #EAF5EE;
+  --accent: #25A653;
+  --dark: #14231A;
+  --text: #475569;
+  --muted: #64748B;
+  --white: #FFFFFF;
+  --light: #F7FAF8;
+  --border: #E2EAE4;
+  --shadow: 0 12px 35px rgba(17,106,46,.08);
+  --radius: 18px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--dark);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+section {
+  padding: 90px 0;
+  scroll-margin-top: 85px;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--primary);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.brand img {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-links a {
+  color: var(--dark);
+  font-size: 13px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 13px 23px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 13px;
+  transition: .25s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  color: white !important;
+  background: var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.btn-outline {
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--primary-light);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 27px;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, #D8EFDF 0, transparent 35%),
+    linear-gradient(135deg, #F0F8F2, #FFFFFF 75%);
+  padding: 95px 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--primary);
+  background: var(--primary-light);
+  border: 1px solid #CDE6D4;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  font-weight: 800;
+  margin-bottom: 23px;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.hero-description {
+  font-size: 16px;
+  color: var(--text);
+  max-width: 590px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.hero-visual {
+  min-height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visual-main {
+  background: white;
+  border: 1px solid var(--border);
+  box-shadow: 0 25px 65px rgba(17,106,46,.12);
+  border-radius: 25px;
+  width: 100%;
+  max-width: 410px;
+  padding: 32px;
+  text-align: center;
+}
+
+.visual-icon {
+  width: 110px;
+  height: 110px;
+  background: var(--primary-light);
+  border-radius: 28px;
+  display: grid;
+  place-items: center;
+  font-size: 55px;
+  margin: 0 auto 22px;
+}
+
+.visual-main h3 {
+  color: var(--primary);
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.visual-main p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.visual-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.visual-feature {
+  background: var(--light);
+  padding: 13px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* INTRO STRIP */
+
+.intro-strip {
+  background: var(--primary);
+  color: white;
+  padding: 25px 0;
+}
+
+.strip-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.strip-item strong {
+  display: block;
+  font-size: 14px;
+}
+
+.strip-item span {
+  opacity: .8;
+  font-size: 12px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  max-width: 720px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.section-label {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-size: clamp(27px, 4vw, 37px);
+  line-height: 1.25;
+  margin: 13px 0;
+  letter-spacing: -.8px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.about-card {
+  padding: 35px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,.025);
+}
+
+.about-card h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: var(--primary);
+}
+
+.about-card p {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.about-card .small-label {
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+/* VISION AND MISSION */
+
+.vm-section {
+  background: var(--light);
+}
+
+.vm-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.vm-card {
+  background: white;
+  padding: 35px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.vm-icon {
+  width: 52px;
+  height: 52px;
+  background: var(--primary-light);
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.vm-card h3 {
+  font-size: 21px;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.vm-card p,
+.vm-card li {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.vm-card ul {
+  list-style: none;
+  margin-top: 14px;
+}
+
+.vm-card li {
+  position: relative;
+  padding-left: 23px;
+  margin-bottom: 12px;
+}
+
+.vm-card li::before {
+  content: "✓";
+  color: var(--accent);
+  font-weight: 800;
+  position: absolute;
+  left: 0;
+}
+
+/* SOLUTIONS */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.service-card {
+  padding: 29px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: white;
+  transition: .25s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: #A6D8B4;
+  box-shadow: var(--shadow);
+}
+
+.service-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: var(--primary-light);
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.service-number {
+  color: #B7DCC1;
+  font-size: 12px;
+  font-weight: 800;
+  margin-top: 20px;
+  display: block;
+}
+
+/* IMPACT */
+
+.impact-section {
+  background: var(--primary-dark);
+  color: white;
+  text-align: center;
+}
+
+.impact-section h2 {
+  font-size: 32px;
+  margin-bottom: 14px;
+}
+
+.impact-section p {
+  color: #D5EBDD;
+  max-width: 720px;
+  margin: auto;
+  font-size: 14px;
+}
+
+.impact-points {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.impact-point {
+  padding: 25px 15px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 15px;
+}
+
+.impact-point span {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.impact-point strong {
+  font-size: 14px;
+}
+
+/* LEADERSHIP */
+
+.team-section {
+  background: var(--light);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.team-card {
+  background: white;
+  padding: 30px 17px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  text-align: center;
+  transition: .25s;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0 auto 18px;
+  border: 5px solid var(--primary-light);
+}
+
+.team-card h3 {
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.team-card p {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* CTA */
+
+.cta-section {
+  padding: 75px 0;
+}
+
+.cta-box {
+  background: linear-gradient(120deg, var(--primary), #17833D);
+  border-radius: 24px;
+  padding: 65px 30px;
+  text-align: center;
+  color: white;
+}
+
+.cta-box h2 {
+  font-size: clamp(26px,4vw,36px);
+  margin-bottom: 14px;
+}
+
+.cta-box p {
+  color: #E1F3E6;
+  font-size: 14px;
+  max-width: 650px;
+  margin: 0 auto 28px;
+}
+
+.btn-white {
+  background: white;
+  color: var(--primary);
+}
+
+.btn-white:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+/* FOOTER */
+
+footer {
+  background: #102319;
+  color: #D1DFD5;
+  padding: 65px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 45px;
+  padding-bottom: 45px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.footer-brand {
+  color: white;
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  font-size: 13px;
+  color: #B9C9BE;
+  max-width: 340px;
+}
+
+.footer-col h4 {
+  color: white;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 11px;
+}
+
+.footer-col a {
+  color: #B9C9BE;
+  font-size: 12px;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 22px;
+  font-size: 11px;
+  color: #9DAFA2;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px) {
+  .hero-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
+
+@media(max-width: 700px) {
+  section {
+    padding: 65px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 5px 0;
+  }
+
+  .nav-links .btn {
+    text-align: center;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .vm-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero-visual {
+    min-height: 320px;
+  }
+
+  .strip-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .impact-points {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .cta-box {
+    padding: 45px 22px;
+  }
+}
+
+@media(max-width: 390px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
 </head>
-<body class="bg-white text-slate-800 font-sans antialiased">
 
-  <!-- Navigation -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <img src="logo.png" alt="Ufugaji Update Logo" class="h-12 w-12 object-contain" />
-        <div>
-          <span class="text-xl font-extrabold text-brand-700 tracking-tight block leading-none">UFUGAJI UPDATE</span>
-          <span class="text-[11px] font-medium text-slate-500 tracking-wider uppercase">AgriTech Platform</span>
-        </div>
-      </a>
+<body>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
-        <a href="#about" class="hover:text-brand-600 transition">Who We Are</a>
-        <a href="#vision-mission" class="hover:text-brand-600 transition">Vision & Mission</a>
-        <a href="#services" class="hover:text-brand-600 transition">Our Services</a>
-        <a href="#leadership" class="hover:text-brand-600 transition">Leadership</a>
-        <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
-      </nav>
+<!-- HEADER -->
 
-      <div class="flex items-center gap-3">
-        <a href="https://ufugajiupdate.co.tz" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-bold text-white bg-brand-600 hover:bg-brand-700 shadow-sm transition">
-          Launch Web App &rarr;
+<header>
+  <div class="container nav-container">
+
+    <a href="#home" class="brand">
+      <img src="logo.png" alt="Ufugaji Update Logo"
+           onerror="this.style.display='none'">
+      <span>UFUGAJI UPDATE</span>
+    </a>
+
+    <button class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="navLinks">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#vision">Vision & Mission</a>
+      <a href="#services">Solutions</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#app" class="btn btn-primary">Launch Web App →</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div>
+      <span class="eyebrow">
+        DIGITAL LIVESTOCK & AGRITECH PLATFORM
+      </span>
+
+      <h1>
+        Empowering Livestock Farmers Through
+        <span>Technology & Innovation.</span>
+      </h1>
+
+      <p class="hero-description">
+        Connecting livestock farmers, veterinary professionals,
+        livestock experts and agricultural stakeholders through
+        one integrated digital platform for reliable knowledge,
+        smart farm management and professional support.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#app" class="btn btn-primary">
+          Access Platform →
+        </a>
+
+        <a href="#about" class="btn btn-outline">
+          Discover Our Platform
         </a>
       </div>
     </div>
-  </header>
 
-  <!-- Hero Section -->
-  <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/70 via-white to-white pt-16 pb-20 lg:pt-24 lg:pb-28">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-7 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider mb-6">
-            Digital Livestock Innovation
-          </div>
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.12] mb-6">
-            Empowering Livestock Farmers Through <span class="text-brand-600">Technology &amp; Innovation.</span>
-          </h1>
-          <p class="text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
-            Connecting livestock farmers, veterinary professionals, and agricultural experts through an integrated digital platform for smarter farm management and sustainable growth.
-          </p>
-          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-            <a href="https://ufugajiupdate.co.tz" class="w-full sm:w-auto px-8 py-4 rounded-full text-base font-bold text-white bg-brand-600 hover:bg-brand-700 shadow-lg shadow-brand-600/20 transition text-center">
-              Access Platform (Login / Register)
-            </a>
-            <a href="#about" class="w-full sm:w-auto px-8 py-4 rounded-full text-base font-bold text-brand-700 bg-white border border-brand-200 hover:bg-brand-50 transition text-center">
-              Learn More About Us
-            </a>
-          </div>
-        </div>
+    <div class="hero-visual">
 
-        <div class="lg:col-span-5 flex justify-center">
-          <div class="relative w-72 h-72 sm:w-96 sm:h-96 rounded-3xl bg-white shadow-xl border border-brand-100 p-8 flex flex-col items-center justify-center">
-            <img src="logo.png" alt="Ufugaji Update Brand Mark" class="w-56 h-56 sm:w-72 sm:h-72 object-contain" />
-            <p class="mt-4 text-xs font-bold uppercase tracking-widest text-brand-700">Cattle • Swine • Goats • Poultry • Aquaculture</p>
-          </div>
+      <div class="visual-main">
+        <div class="visual-icon">🌱</div>
+
+        <h3>UFUGAJI UPDATE</h3>
+
+        <p>
+          Smart Solutions for Modern Livestock Farming
+        </p>
+
+        <div class="visual-features">
+          <div class="visual-feature">🤖 AI Assistant</div>
+          <div class="visual-feature">📊 Smart Records</div>
+          <div class="visual-feature">🩺 Veterinary Support</div>
+          <div class="visual-feature">💬 Farmer Community</div>
         </div>
       </div>
+
     </div>
-  </section>
 
-  <!-- Who We Are & Goal -->
-  <section id="about" class="py-20 bg-white border-t border-slate-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-2 gap-12 items-start">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-brand-600">About Ufugaji Update</span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-6">Who We Are</h2>
-          <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-5">
-            <strong>Ufugaji Update</strong> is a digital livestock management and agricultural technology platform dedicated to transforming the livestock sector through innovation, knowledge sharing, and accessible digital solutions.
-          </p>
-          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
-            We connect livestock farmers, veterinary professionals, livestock experts, and agricultural stakeholders through an integrated platform that provides access to reliable information, professional support, and livestock-related services.
-          </p>
-        </div>
+  </div>
+</section>
 
-        <div class="bg-brand-700 text-white rounded-3xl p-8 sm:p-10 shadow-xl">
-          <div class="w-12 h-12 rounded-2xl bg-white/15 flex items-center justify-center mb-6">
-            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-          </div>
-          <span class="text-xs font-bold uppercase tracking-widest text-brand-100">Strategic Focus</span>
-          <h3 class="text-2xl sm:text-3xl font-extrabold mt-1 mb-4">Our Core Goal</h3>
-          <p class="text-brand-50 text-base sm:text-lg leading-relaxed">
-            Our goal is to empower farmers with the knowledge, tools, and connections they need to make informed decisions, improve livestock management practices, and build sustainable and productive livestock enterprises.
-          </p>
-        </div>
-      </div>
+<!-- INTRO STRIP -->
+
+<div class="intro-strip">
+  <div class="container strip-grid">
+
+    <div class="strip-item">
+      <strong>Technology Driven</strong>
+      <span>Digital livestock solutions</span>
     </div>
-  </section>
 
-  <!-- Vision & Mission -->
-  <section id="vision-mission" class="py-20 bg-brand-50/50 border-y border-brand-100/60">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-14">
-        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Our Direction</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Vision &amp; Mission</h2>
+    <div class="strip-item">
+      <strong>Knowledge Powered</strong>
+      <span>Reliable information and education</span>
+    </div>
+
+    <div class="strip-item">
+      <strong>Farmer Focused</strong>
+      <span>Solutions designed around farmers</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT US -->
+
+<section id="about">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">Who We Are</span>
+      <h2>Transforming Livestock Farming Through Innovation</h2>
+      <p>
+        Building a connected livestock ecosystem through
+        technology, knowledge sharing and accessible digital solutions.
+      </p>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-card">
+        <div class="small-label">ABOUT UFUGAJI UPDATE</div>
+
+        <h3>Who We Are</h3>
+
+        <p>
+          Ufugaji Update is a digital livestock management and
+          agricultural technology platform dedicated to transforming
+          the livestock sector through innovation, knowledge sharing
+          and accessible digital solutions.
+          <br><br>
+          We connect livestock farmers, veterinary professionals,
+          livestock experts and agricultural stakeholders through
+          an integrated platform that provides access to reliable
+          information, professional support and livestock-related services.
+        </p>
       </div>
 
-      <div class="grid lg:grid-cols-12 gap-8">
-        <!-- Vision -->
-        <div class="lg:col-span-5 bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-brand-100 flex flex-col justify-between">
-          <div>
-            <div class="inline-flex items-center px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider mb-5">
-              Our Vision
-            </div>
-            <h3 class="text-2xl font-bold text-slate-900 mb-4">Leading Digital Livestock Transformation in Africa</h3>
-            <p class="text-slate-600 text-base leading-relaxed">
-              To become a leading digital platform for livestock development in Africa, empowering farmers and industry stakeholders through technology, innovation, and access to reliable agricultural knowledge and services.
-            </p>
-          </div>
-          <div class="mt-8 pt-6 border-t border-slate-100 text-sm font-semibold text-brand-700">
-            Innovation • Accessibility • Sustainability
-          </div>
-        </div>
+      <div class="about-card">
+        <div class="small-label">OUR CORE OBJECTIVE</div>
 
-        <!-- Mission -->
-        <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-brand-100">
-          <div class="inline-flex items-center px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider mb-5">
-            Our Mission
-          </div>
-          <h3 class="text-2xl font-bold text-slate-900 mb-6">Improving Livestock Farming Through Accessible Digital Solutions</h3>
-          <ul class="space-y-4">
-            <li class="flex items-start gap-3.5">
-              <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-brand-600 text-white flex items-center justify-center text-xs font-bold">&#10003;</span>
-              <span class="text-slate-700">Provide farmers with reliable livestock information, education, and practical guidance.</span>
-            </li>
-            <li class="flex items-start gap-3.5">
-              <span class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-brand-600 text-white flex items-center justify-center text-xs font-bold">&#10003;</span>
-              <span class="text-slate-700">Connect farmers with qualified veterinary professionals and livestock experts.</span>
-            </li>
-            <li class="flex items-start gap-3.5">
+        <h3>Our Purpose</h3>
+
+        <p>
+          Our goal is to empower farmers with the knowledge, tools
+          and connections they need to make informed decisions,
+          improve livestock management practices and build
+          sustainable and productive livestock enterprises.
+          <br><br>
+          Through digital innovation, we aim to bridge information
+          gaps and improve access to professional services and
+          opportunities across the livestock value chain.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VISION AND MISSION -->
+
+<section class="vm-section" id="vision">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">Our Strategic Direction</span>
+      <h2>Vision & Mission</h2>
+      <p>
+        Our commitment to building a more informed, connected
+        and productive livestock sector.
+      </p>
+    </div>
+
+    <div class="vm-grid">
+
+      <div class="vm-card">
+        <div class="vm-icon">🌍</div>
+
+        <h3>Our Vision</h3>
+
+        <p>
+          To become a leading digital platform for livestock
+          development in Africa, empowering farmers and industry
+          stakeholders through technology, innovation and access
+          to reliable agricultural knowledge and services.
+        </p>
+      </div>
+
+      <div class="vm-card">
+        <div class="vm-icon">🎯</div>
+
+        <h3>Our Mission</h3>
+
+        <p>
+          To improve livestock farming through accessible
+          digital solutions that:
+        </p>
+
+        <ul>
+          <li>Provide reliable livestock information and practical guidance.</li>
+          <li>Connect farmers with qualified veterinary professionals.</li>
+          <li>Promote access to livestock products and agricultural markets.</li>
+          <li>Encourage modern and sustainable farming practices.</li>
+          <li>Empower stakeholders through technology and collaboration.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORM SOLUTIONS -->
+
+<section id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">Our Digital Ecosystem</span>
+      <h2>Integrated Platform Solutions</h2>
+      <p>
+        A connected ecosystem of digital tools designed to
+        simplify livestock management, improve access to
+        knowledge and connect farmers with opportunities.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🤖</div>
+
+        <h3>AI Assistant</h3>
+
+        <p>
+          Intelligent digital assistance providing livestock
+          information, practical guidance and data-driven support
+          for daily farm management decisions.
+        </p>
+
+        <span class="service-number">01 / INTELLIGENCE</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+
+        <h3>Smart Farm Records</h3>
+
+        <p>
+          Digital management of livestock inventory, vaccinations,
+          breeding cycles, feeding, expenses and production performance.
+        </p>
+
+        <span class="service-number">02 / MANAGEMENT</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🩺</div>
+
+        <h3>Daktari Mtaani Kwako</h3>
+
+        <p>
+          Connecting livestock farmers with veterinary professionals
+          and livestock extension officers for accessible
+          professional field support.
+        </p>
+
+        <span class="service-number">03 / PROFESSIONAL SUPPORT</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🛒</div>
+
+        <h3>Gulio (Marketplace)</h3>
+
+        <p>
+          A digital marketplace connecting farmers, buyers,
+          suppliers and livestock service providers to improve
+          access to products and market opportunities.
+        </p>
+
+        <span class="service-number">04 / MARKET ACCESS</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">💬</div>
+
+        <h3>Gumzo</h3>
+
+        <p>
+          An interactive digital community where farmers,
+          experts and stakeholders share experiences,
+          exchange knowledge and discuss livestock challenges.
+        </p>
+
+        <span class="service-number">05 / COMMUNITY</span>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🔬</div>
+
+        <h3>Research Centre</h3>
+
+        <p>
+          A knowledge hub for livestock research, technical
+          publications, practical manuals, verified resources
+          and modern agribusiness insights.
+        </p>
+
+        <span class="service-number">06 / KNOWLEDGE</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+
+<section class="impact-section">
+  <div class="container">
+
+    <h2>Building the Future of Livestock Farming</h2>
+
+    <p>
+      Ufugaji Update seeks to strengthen the livestock ecosystem
+      by bridging the gap between farmers, professional expertise,
+      agricultural knowledge and market opportunities.
+    </p>
+
+    <div class="impact-points">
+
+      <div class="impact-point">
+        <span>🌱</span>
+        <strong>Improved Farm Productivity</strong>
+      </div>
+
+      <div class="impact-point">
+        <span>🤝</span>
+        <strong>Stronger Industry Connections</strong>
+      </div>
+
+      <div class="impact-point">
+        <span>💡</span>
+        <strong>Technology & Knowledge Access</strong>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+
+<section class="team-section" id="leadership">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">Our People</span>
+      <h2>Executive Leadership</h2>
+      <p>
+        The leadership team driving the vision, strategy
+        and innovation behind Ufugaji Update.
+      </p>
+    </div>
+
+    <div class="team-grid">
+
+      <div class="team-card">
+        <div class="avatar">SM</div>
+        <h3>SAID S. MKOMWA</h3>
+        <p>Chief Executive Officer</p>
+      </div>
+
+      <div class="team-card">
+        <div class="avatar">AM</div>
+        <h3>AZIZA I. MABIKI</h3>
+        <p>Chief Operating Officer</p>
+      </div>
+
+      <div class="team-card">
+        <div class="avatar">KO</div>
+        <h3>KASSIM J. OMARY</h3>
+        <p>Chief Technical Officer</p>
+      </div>
+
+      <div class="team-card">
+        <div class="avatar">CS</div>
+        <h3>CELIN B. SWAI</h3>
+        <p>Chief Financial Officer</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta-section" id="app">
+  <div class="container">
+
+    <div class="cta-box">
+
+      <h2>Ready to Transform Your Livestock Enterprise?</h2>
+
+      <p>
+        Join the growing digital livestock ecosystem.
+        Access innovative tools, reliable knowledge,
+        professional support and opportunities to grow
+        your livestock enterprise.
+      </p>
+
+      <a href="#contact" class="btn btn-white">
+        Explore Ufugaji Update →
+      </a>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-about">
+
+        <div class="footer-brand">UFUGAJI UPDATE</div>
+
+        <p>
+          Empowering livestock farmers through technology
+          and innovation. Connecting farmers, experts and
+          markets through an integrated digital livestock
+          and AgriTech ecosystem.
+        </p>
+
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#vision">Vision & Mission</a></li>
+          <li><a href="#services">Our Solutions</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Platform Solutions</h4>
+
+        <ul>
+          <li><a href="#services">AI Assistant</a></li>
+          <li><a href="#services">Smart Farm Records</a></li>
+          <li><a href="#services">Daktari Mtaani Kwako</a></li>
+          <li><a href="#services">Gulio</a></li>
+          <li><a href="#services">Gumzo</a></li>
+          <li><a href="#services">Research Centre</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Ufugaji Update.
+      All Rights Reserved.
+      <br>
+      Empowering Livestock Farmers Through Technology & Innovation.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+  const isOpen = navLinks.classList.toggle("active");
+
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation menu" : "Open navigation menu"
+  );
+
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation menu");
+    menuToggle.textContent = "☰";
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
